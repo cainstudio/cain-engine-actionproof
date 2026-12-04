@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-engine-actionproof",
+ "component": "actionproof",
+ "description": "ActionProof: rule engine that binds decisions to effects",
+ "recorded_at": "2026-12-04T12:17:08.389252Z",
+ "command": "python3 -m pytest -q actionproof",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 9 passed in 1.34s ===============================",
+ "evidence_sha256": "66ec0ca247617cfa56aa9944eea2f8e71f1d7e8932efb31b1374af3e85380429",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
